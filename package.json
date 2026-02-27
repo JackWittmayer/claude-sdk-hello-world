@@ -1,0 +1,19 @@
+{
+  "name": "claude-sdk-hello-world",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Minimal example of invoking Claude Code programmatically via the Anthropic Agent SDK",
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.2.52"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "tsx": "^4",
+    "typescript": "^5"
+  },
+  "scripts": {
+    "start": "tsx src/main.ts",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  }
+}
